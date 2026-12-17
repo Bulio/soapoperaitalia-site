@@ -206,6 +206,7 @@ aside .yt-box .bottone { display: block; }
 .video { margin: 24px 0 28px; }
 .video .telaio { position: relative; padding-top: 56.25%; border-radius: 8px; overflow: hidden;
   background: #000; }
+.libro-nota { font-size: 13px; line-height: 1.4; opacity: .8; margin: 8px 0 0; }
 .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .altri-video { margin: 28px 0 8px; }
 .altri-video h2 { font-size: 20px; margin: 0 0 12px; }
@@ -378,12 +379,12 @@ if(l.length){el.src=l.shift();el.dataset.fb=JSON.stringify(l)}else{el.onerror=nu
 
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7778653397776213" crossorigin="anonymous"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "41c3eca4ff2b438c8cb2f7ccc37d9077"}'></script>
-<script>(function(){var f=0;function go(){if(f)return;f=1;(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","y3rrqcrvqb");}["pointerdown","keydown","touchstart","scroll"].forEach(function(v){addEventListener(v,go,{once:1,passive:1})});setTimeout(go,2500)})();</script>
+<script>(function(){var f=0;function segnale(v){window.clarity("consentv2",{ad_Storage:"denied",analytics_Storage:v})}function go(){if(f){window.clarity("start");segnale("granted");return}f=1;(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","y3rrqcrvqb");segnale("granted")}function stop(){if(!f)return;segnale("denied");window.clarity("stop")}var n=0;(function w(){if(typeof window.__tcfapi=="function"){window.__tcfapi("addEventListener",2,function(d,ok){if(!ok||!d)return;if(d.gdprApplies===false){go();return}if(d.eventStatus=="tcloaded"||d.eventStatus=="useractioncomplete"){var c=(d.purpose&&d.purpose.consents)||{};if(c[1]&&c[8])go();else stop()}});return}if(++n<60)setTimeout(w,500)})()})();</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://soapoperaitalia.com/"}, {"@type": "ListItem", "position": 2, "name": "Tradimento"}]}</script>
 </head>
 <body>
 <div class="topbar"><div class="wrap">
-  <span class="oggi">mercoledì 16 dicembre 2026</span>
+  <span class="oggi">giovedì 17 dicembre 2026</span>
   
   <span class="cerca"><input type="search" id="q" placeholder="Cerca…" aria-label="Cerca nel sito"></span>
 </div></div>
@@ -413,6 +414,7 @@ if(l.length){el.src=l.shift();el.dataset.fb=JSON.stringify(l)}else{el.onerror=nu
     <a href="/contatti/">Contatti</a>
     <a href="/privacy/">Privacy</a>
     <a href="/cookie/">Cookie</a>
+    <a href="/privacy/#consenso" onclick="return gestisciPrivacy()">Gestisci opzioni privacy</a>
     <a href="/cerca/">Cerca</a>
     <a href="/feed.xml">RSS</a>
   </div>
@@ -424,7 +426,15 @@ if(l.length){el.src=l.shift();el.dataset.fb=JSON.stringify(l)}else{el.onerror=nu
     Il canale YouTube collegato è <a href="https://www.youtube.com/channel/UCjid0Q5NC0No3HRHIF2_tdg">Soap Opera Italia</a> —
     trovi il nostro canale gemello su <a href="https://serietvfans.com">Serie TV Fans</a>.
   </p>
+  <p class="fdisclaimer">In qualità di Affiliato Amazon riceviamo un guadagno dagli acquisti idonei.</p>
+  <p class="fdisclaimer">Giuliano Puggioni, impresa individuale · Via Genova 10, 07100 Sassari (SS) · P. IVA 02505340907 · REA SS-181151 · PEC <a href="mailto:puggionigiuliano@pec.it">puggionigiuliano@pec.it</a></p>
 </div></footer>
+<script>function gestisciPrivacy(){var n=0,sp="/privacy/#consenso";(function w(){
+if(typeof window.__tcfapi==="function"){var g=window.googlefc=window.googlefc||{};g.callbackQueue=g.callbackQueue||[];
+window.__tcfapi("getTCData",2,function(d,ok){if(ok){g.callbackQueue.push(function(){g.showRevocationMessage()})}else{location.href=sp}});return}
+if(!document.querySelector('script[src*="adsbygoogle"]')){location.href="/?gestisci-privacy=1";return}
+if(++n<20){setTimeout(w,250)}else{location.href=sp}})();return false}
+if(location.search.indexOf("gestisci-privacy=1")>-1)gestisciPrivacy();</script>
 <script>
 document.getElementById('q').addEventListener('keydown', function(ev) {
   if (ev.key !== 'Enter') return;

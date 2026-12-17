@@ -182,6 +182,7 @@ aside .yt-box .bottone { display: block; }
 .video { margin: 24px 0 28px; }
 .video .telaio { position: relative; padding-top: 56.25%; border-radius: 8px; overflow: hidden;
   background: #000; }
+.libro-nota { font-size: 13px; line-height: 1.4; opacity: .8; margin: 8px 0 0; }
 .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .altri-video { margin: 28px 0 8px; }
 .altri-video h2 { font-size: 20px; margin: 0 0 12px; }

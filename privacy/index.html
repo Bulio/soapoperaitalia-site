@@ -206,6 +206,7 @@ aside .yt-box .bottone { display: block; }
 .video { margin: 24px 0 28px; }
 .video .telaio { position: relative; padding-top: 56.25%; border-radius: 8px; overflow: hidden;
   background: #000; }
+.libro-nota { font-size: 13px; line-height: 1.4; opacity: .8; margin: 8px 0 0; }
 .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .altri-video { margin: 28px 0 8px; }
 .altri-video h2 { font-size: 20px; margin: 0 0 12px; }
@@ -377,11 +378,11 @@ footer .fserie, footer .flegali { display: flex; flex-wrap: wrap; gap: 8px 16px;
 if(l.length){el.src=l.shift();el.dataset.fb=JSON.stringify(l)}else{el.onerror=null}}</script>
 
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "41c3eca4ff2b438c8cb2f7ccc37d9077"}'></script>
-<script>(function(){var f=0;function go(){if(f)return;f=1;(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","y3rrqcrvqb");}["pointerdown","keydown","touchstart","scroll"].forEach(function(v){addEventListener(v,go,{once:1,passive:1})});setTimeout(go,2500)})();</script>
+<script>(function(){var f=0;function segnale(v){window.clarity("consentv2",{ad_Storage:"denied",analytics_Storage:v})}function go(){if(f){window.clarity("start");segnale("granted");return}f=1;(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","y3rrqcrvqb");segnale("granted")}function stop(){if(!f)return;segnale("denied");window.clarity("stop")}var n=0;(function w(){if(typeof window.__tcfapi=="function"){window.__tcfapi("addEventListener",2,function(d,ok){if(!ok||!d)return;if(d.gdprApplies===false){go();return}if(d.eventStatus=="tcloaded"||d.eventStatus=="useractioncomplete"){var c=(d.purpose&&d.purpose.consents)||{};if(c[1]&&c[8])go();else stop()}});return}if(++n<60)setTimeout(w,500)})()})();</script>
 </head>
 <body>
 <div class="topbar"><div class="wrap">
-  <span class="oggi">mercoledì 16 dicembre 2026</span>
+  <span class="oggi">giovedì 17 dicembre 2026</span>
   
   <span class="cerca"><input type="search" id="q" placeholder="Cerca…" aria-label="Cerca nel sito"></span>
 </div></div>
@@ -394,171 +395,136 @@ if(l.length){el.src=l.shift();el.dataset.fb=JSON.stringify(l)}else{el.onerror=nu
 <div class="briciole"><a href="/">Home</a> › Privacy policy</div>
 <div class="pagina"><h1>Privacy policy</h1>
 
-<p><em>Ultimo aggiornamento: 29 agosto 2026</em></p>
-<p>Questa informativa descrive come <strong>Soap Opera Italia</strong>
-(soapoperaitalia.com) tratta i dati personali di chi visita il sito, ai sensi degli
-articoli 13 e 14 del Regolamento (UE) 2016/679 (GDPR) e del D.lgs. 196/2003 come
-modificato dal D.lgs. 101/2018.</p>
+<p><em>Ultimo aggiornamento: 17 dicembre 2026</em></p>
+<p>Questa informativa spiega come <strong>Soap Opera Italia</strong> (soapoperaitalia.com) tratta i dati
+di chi visita il sito, ai sensi dell'articolo 13 del Regolamento (UE) 2016/679 (GDPR) e del D.lgs.
+196/2003 (Codice privacy).</p>
 
 <h2>Titolare del trattamento</h2>
-<p><strong>Giuliano Puggioni</strong><br>
-Email: <a href="mailto:giulianop991@gmail.com">giulianop991@gmail.com</a> — oppure la pagina
-<a href="/contatti/">contatti</a>.</p>
-<p>Non è stato nominato un Responsabile della protezione dei dati (DPO): il
-trattamento non rientra nei casi in cui l'articolo 37 del GDPR lo rende obbligatorio.</p>
-
-<h2>Che tipo di sito è questo</h2>
-<p>Questo è un <strong>sito statico</strong>: non ha registrazione, non ha area
-riservata, non ha moduli di contatto o di iscrizione e <strong>non chiede né
-memorizza alcun dato che tu debba digitare</strong>. Tutto ciò che viene trattato è
-descritto qui sotto e deriva dal semplice fatto tecnico di aprire una pagina web.</p>
+<p><strong>Giuliano Puggioni, impresa individuale</strong><br>
+Via Genova 10, 07100 Sassari (SS) · P. IVA 02505340907 · REA SS-181151<br>
+PEC: <a href="mailto:puggionigiuliano@pec.it">puggionigiuliano@pec.it</a> · Email: <a href="mailto:giulianop991@gmail.com">giulianop991@gmail.com</a></p>
+<p>Non è stato nominato un Responsabile della protezione dei dati (DPO): non ricorrono i casi
+dell'articolo 37 del GDPR.</p>
 
 <h2>I trattamenti, uno per uno</h2>
+<h3>1. Aprire una pagina (dati tecnici del server)</h3>
 
-<h3>1. Log di sistema del provider</h3>
-<p>Il sito è ospitato su <strong>GitHub Pages (GitHub, Inc.)</strong>, che come qualunque
-server web registra automaticamente le richieste ricevute: indirizzo IP, data e ora,
-pagina richiesta, tipo di browser. Sono dati necessari a consegnare le pagine e a
-garantire la sicurezza del servizio.</p>
+<p>Il sito è ospitato su <strong>GitHub Pages (GitHub, Inc.)</strong>. Come ogni server web registra le
+richieste: indirizzo IP, data e ora, pagina richiesta, tipo di browser.</p>
 <ul>
-<li><strong>Finalità:</strong> erogare il sito e proteggerlo da abusi.</li>
-<li><strong>Base giuridica:</strong> legittimo interesse del titolare a fornire un
-servizio funzionante e sicuro (art. 6.1.f GDPR).</li>
-<li><strong>Conservazione:</strong> secondo le politiche del provider; il titolare non
-accede a questi log e non li conserva.</li>
-<li><a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="nofollow noopener">Informativa del provider</a></li>
+<li><strong>Finalità:</strong> farti arrivare la pagina e proteggere il servizio.</li>
+<li><strong>Base giuridica:</strong> legittimo interesse a offrire un sito funzionante e sicuro (art. 6.1.f GDPR).</li>
+<li><a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="nofollow noopener">Informativa del fornitore</a></li>
 </ul>
+<p>Il sito non ha registrazione, area riservata, moduli di iscrizione né commenti. L'unico campo è
+la casella di ricerca: quello che scrivi finisce nell'indirizzo della pagina dei risultati, quindi
+compare in quei dati tecnici come qualsiasi indirizzo.</p><h3>2. Conteggio delle visite</h3>
 
-<h3>2. Statistiche di visita</h3>
-<p>Per sapere quali pagine vengono lette usiamo <strong>Cloudflare Web Analytics</strong>.
-È uno strumento di misurazione che <strong>non installa cookie</strong>, non scrive
-identificatori sul tuo dispositivo e <strong>non ti segue da un sito all'altro</strong>:
-non costruisce alcun profilo e non consente di risalire alla singola persona.</p>
+<p>Usiamo <strong>Cloudflare Web Analytics</strong>, che <strong>non installa cookie</strong>, non
+scrive identificatori sul tuo dispositivo e non ti segue da un sito all'altro.</p>
 <ul>
-<li><strong>Dati:</strong> pagina visitata, pagina di provenienza, tipo di dispositivo,
-Paese, in forma aggregata. L'indirizzo IP è usato solo nell'istante della richiesta per
-ricavare il Paese e <strong>non viene conservato</strong>.</li>
-<li><strong>Finalità:</strong> capire quali contenuti interessano, per scriverne di migliori.</li>
-<li><strong>Base giuridica:</strong> legittimo interesse (art. 6.1.f GDPR). Non essendo
-impiegati cookie né identificatori persistenti, non è richiesto un consenso preventivo
-ai sensi dell'art. 122 del Codice privacy.</li>
-<li><strong>Conservazione:</strong> dati aggregati, secondo la
-<a href="https://www.cloudflare.com/privacypolicy/" rel="nofollow noopener">policy di Cloudflare</a>.</li>
-</ul>
+<li><strong>Dati:</strong> pagina vista, pagina di provenienza, tipo di dispositivo e browser, Paese,
+in forma aggregata.</li>
+<li><strong>Finalità:</strong> capire quali contenuti interessano.</li>
+<li><strong>Base giuridica:</strong> legittimo interesse (art. 6.1.f GDPR).</li>
+<li><a href="https://www.cloudflare.com/privacypolicy/" rel="nofollow noopener">Informativa di Cloudflare</a></li>
+</ul><h3>3. Mappe di clic e di scorrimento (solo se accetti)</h3>
 
-<h3>4. Mappe di clic e di scorrimento</h3>
-<p>Usiamo <strong>Microsoft Clarity</strong> per capire come vengono lette le pagine:
-fino a che punto scorri un articolo, su quali link porti il dito o il mouse, dove ti
-fermi. È configurato in <strong>modalità senza cookie</strong>: <strong>non scrive nulla sul tuo dispositivo</strong> e le pagine che apri <strong>non vengono collegate tra loro</strong>, quindi non si forma alcun profilo che ti riguardi.</p>
+<p>Usiamo <strong>Microsoft Clarity</strong> per vedere come vengono letti gli articoli. Registra
+clic e tocchi, movimenti del puntatore, scorrimento, dimensione dello schermo, tipo di dispositivo,
+pagine viste nella visita, e permette di rivedere la visita in forma di riproduzione.</p>
+<p><strong>Parte solo se dai il consenso</strong> nel messaggio di Google (archiviare informazioni
+sul dispositivo e misurare i contenuti). Se rifiuti, o se il messaggio non compare, lo strumento non
+viene caricato. Se il tuo Paese è fuori dall'area a cui si applicano queste norme europee (Spazio
+economico europeo, Regno Unito, Svizzera), parte senza la richiesta.</p>
 <ul>
-<li><strong>Dati:</strong> movimenti del puntatore, clic e tocchi, profondità di
-scorrimento, dimensione dello schermo, tipo di dispositivo e browser, ciascuna pagina considerata a sé.</li>
-<li><strong>Finalità:</strong> capire quali parti degli articoli vengono lette davvero
-e quali vengono saltate, per scriverli meglio e sistemare ciò che non funziona.</li>
-<li><strong>Base giuridica:</strong> legittimo interesse (art. 6.1.f GDPR) a capire come vengono letti i nostri contenuti. Non essendo archiviata alcuna informazione sul tuo dispositivo, <strong>non è richiesto un consenso preventivo</strong> ai sensi dell’art. 122 del Codice privacy.</li>
-<li><strong>Mascheramento:</strong> Clarity oscura per impostazione predefinita il
-testo digitato nei campi di inserimento. Su questo sito non ci sono comunque moduli
-di registrazione né aree riservate.</li>
-<li><strong>Traffico automatico:</strong> il rilevamento dei bot è attivo, così le
-visite dei crawler non finiscono nelle statistiche.</li>
-<li><strong>Conservazione:</strong> secondo la
-<a href="https://privacy.microsoft.com/it-it/privacystatement" rel="nofollow noopener">informativa
-di Microsoft</a>.</li>
-</ul>
+<li><strong>Base giuridica:</strong> il tuo <strong>consenso</strong> (art. 6.1.a GDPR e art. 122 del
+Codice privacy), che puoi revocare quando vuoi.</li>
+<li><a href="https://privacy.microsoft.com/it-it/privacystatement" rel="nofollow noopener">Informativa di Microsoft</a></li>
+</ul><h3>4. Pubblicità e messaggio di consenso</h3>
 
-<h3>3. Pubblicità</h3>
-<p>Su questo sito è presente il codice pubblicitario di <strong>Google AdSense</strong>.
-In questa fase <strong>non vengono ancora pubblicati annunci</strong> e non vengono installati cookie pubblicitari: il codice contatta i server di Google, che ricevono il tuo indirizzo IP, ma gli spazi restano vuoti. Prima che gli annunci vengano attivati sarà pubblicato un messaggio di richiesta del consenso conforme alle norme europee.</p>
-<p>Nel funzionamento della pubblicità intervengono questi servizi Google, che ricevono
-il tuo indirizzo IP:</p>
-<ul>
-<li><em>pagead2.googlesyndication.com</em> — selezione e consegna degli annunci</li>
-<li><em>ep1.adtrafficquality.google</em> ed <em>ep2.adtrafficquality.google</em> —
-verifiche antifrode sul traffico pubblicitario</li>
-
-</ul>
+<p>Le pagine contengono il codice di <strong>Google AdSense</strong>. Quando le apri, il tuo browser
+contatta i server di Google, che ricevono il tuo indirizzo IP e l'indirizzo della pagina. Lo stesso
+codice mostra, dove previsto, il messaggio di consenso di Google (standard IAB TCF) e salva la tua
+scelta in un cookie tecnico (<em>FCCDCF</em>) o nella memoria del browser.</p>
+<p>Se acconsenti, Google e i suoi partner possono usare cookie e identificatori per scegliere gli
+annunci, misurarli e limitarne la ripetizione. L'elenco dei partner è dentro il messaggio di
+consenso, alla voce «Gestisci opzioni». Google tratta questi dati come titolare autonomo.</p>
 <ul>
 <li><strong>Finalità:</strong> sostenere i costi del sito con la pubblicità.</li>
-<li><strong>Base giuridica:</strong> legittimo interesse (art. 6.1.f GDPR) per gli annunci non personalizzati e per le verifiche antifrode.</li>
-<li>Dettagli nella <a href="/cookie/">cookie policy</a>.</li>
+<li><strong>Base giuridica:</strong> il tuo <strong>consenso</strong> per cookie e annunci
+personalizzati (art. 6.1.a GDPR e art. 122 del Codice privacy); legittimo interesse (art. 6.1.f) per
+la sicurezza e le verifiche antifrode.</li>
 <li><a href="https://policies.google.com/technologies/partner-sites?hl=it" rel="nofollow noopener">Come
-Google utilizza i dati dei siti partner</a></li>
+Google usa i dati dei siti partner</a></li>
+</ul><h3>5. Video e miniature di YouTube</h3>
+
+<p>Le miniature dei video arrivano dai server di YouTube (<em>i.ytimg.com</em>), che ricevono il tuo
+indirizzo IP. Il <strong>lettore non viene caricato</strong> finché non premi «riproduci»: da quel
+momento si apre su <em>youtube-nocookie.com</em> e valgono le
+<a href="https://policies.google.com/privacy?hl=it" rel="nofollow noopener">norme privacy di Google</a>.</p>
+<ul><li><strong>Base giuridica:</strong> legittimo interesse per la miniatura; la tua richiesta
+(il clic) per il lettore.</li></ul><h3>6. Quando ci scrivi</h3>
+
+<p>Se scrivi a <a href="mailto:giulianop991@gmail.com">giulianop991@gmail.com</a> o alla PEC trattiamo indirizzo, nome e testo del messaggio solo per risponderti.</p>
+<ul><li><strong>Base giuridica:</strong> la tua richiesta (art. 6.1.b) e, quando eserciti un diritto,
+l'obbligo di legge (art. 6.1.c GDPR).</li></ul><h3>7. Collegamenti ai social e al canale Telegram</h3>
+<p>I tasti «Condividi» e «Iscriviti» sono semplici collegamenti: non caricano nulla di WhatsApp, Facebook, Telegram o YouTube finché non li clicchi. Dopo il clic vale l'informativa di quel servizio.</p><h3>8. Link di affiliazione Amazon</h3>
+
+<p>Alcune pagine contengono <strong>link di affiliazione Amazon</strong>, segnalati accanto al link.
+In qualità di Affiliato Amazon riceviamo un guadagno dagli acquisti idonei; per te il prezzo non
+cambia.</p>
+<ul>
+<li>Sono normali collegamenti: finché non li clicchi non parte nulla verso Amazon.</li>
+<li>Dopo il clic sei su Amazon, che usa i propri cookie per attribuire l'acquisto secondo la
+<a href="https://www.amazon.it/gp/help/customer/display.html?nodeId=201909010" rel="nofollow noopener">sua
+informativa</a>.</li>
+<li>Noi riceviamo solo conteggi di clic e ordini: non sappiamo chi sei.</li>
 </ul>
 
-<h3>5. Video e miniature di YouTube</h3>
-<p>Ogni articolo mostra la <strong>miniatura</strong> del video corrispondente, servita
-dai server di YouTube (<em>i.ytimg.com</em>), che registrano la richiesta come qualsiasi
-server web (indirizzo IP, browser).</p>
-<p>Il <strong>lettore video non viene caricato all'apertura della pagina</strong>: al suo
-posto c'è un'immagine con un pulsante. Solo se scegli di premere "riproduci" viene
-caricato il player, sul dominio a privacy aumentata <em>youtube-nocookie.com</em>, e da
-quel momento si applicano le
-<a href="https://policies.google.com/privacy?hl=it" rel="nofollow noopener">norme privacy di Google</a>.
-Se non premi mai play, il tuo browser non contatta mai il lettore di YouTube.</p>
-<ul>
-<li><strong>Base giuridica:</strong> legittimo interesse per la miniatura (necessaria a
-presentare il contenuto); il tuo consenso, espresso con il clic, per l'avvio del lettore.</li>
-</ul>
+<h2 id="consenso">Consenso: come cambiarlo o ritirarlo</h2>
+<p><a href="/privacy/#consenso" onclick="return gestisciPrivacy()">Gestisci opzioni privacy</a> riapre il messaggio di Google. La revoca vale da quel momento e non tocca quello
+che è stato fatto prima. Se il messaggio non si apre, non ti è stato chiesto alcun consenso e le mappe
+di clic sono spente; puoi comunque cancellare cookie e dati del sito dal browser.</p>
 
-<h2>Link di affiliazione</h2>
-<p>Alcune pagine contengono <strong>link di affiliazione Amazon</strong>, segnalati come tali
-nel riquadro che li ospita. Se compri qualcosa dopo averli seguiti, riceviamo una piccola
-commissione: <strong>per te il prezzo non cambia</strong> e non ci sono costi aggiuntivi.</p>
-<ul>
-<li><strong>Cosa succede quando clicchi:</strong> vieni portato su <em>amazon.it</em>. Da quel
-momento il trattamento dei tuoi dati è regolato dall'<a href="https://www.amazon.it/gp/help/customer/display.html?nodeId=201909010" rel="nofollow noopener">informativa
-privacy di Amazon</a>, su cui non abbiamo alcun controllo.</li>
-<li><strong>Cosa NON succede:</strong> il link non installa cookie mentre leggi questa pagina.
-È un normale collegamento: nulla parte finché non lo clicchi. È Amazon, dopo il clic, a
-registrare la provenienza per riconoscere la commissione.</li>
-<li><strong>Cosa riceviamo noi:</strong> soltanto un conteggio aggregato di clic e ordini.
-<strong>Non sappiamo chi sei né cosa hai comprato.</strong></li>
-<li><strong>Base giuridica:</strong> legittimo interesse a sostenere i costi del sito
-(art. 6.1.f GDPR). Il clic è una tua libera scelta.</li>
-</ul>
-<h2>Destinatari dei dati</h2>
-<p>I dati non vengono venduti, ceduti né diffusi. Possono essere trattati, nei limiti
-sopra descritti, dai fornitori dei servizi elencati: GitHub Pages (GitHub, Inc.), Amazon EU S.à r.l., Cloudflare, Inc., Microsoft Ireland Operations Ltd., Google Ireland Ltd. e Google LLC.
-Possono inoltre essere comunicati all'autorità giudiziaria, se richiesto per legge.</p>
+<h2>Per quanto tempo</h2>
+<ul><li><strong>Dati tecnici del server</strong> (GitHub): per il tempo necessario alla sicurezza del servizio, secondo le regole di GitHub; noi non li scarichiamo.</li><li><strong>Cloudflare Web Analytics:</strong> conserviamo solo numeri complessivi, senza dati che identifichino una persona.</li><li><strong>Microsoft Clarity:</strong> le riproduzioni delle visite 30 giorni, le mappe di clic e di scorrimento 9 mesi.</li><li><strong>Pubblicità e scelta sul consenso:</strong> per le durate indicate da Google nel messaggio di consenso e nella sua informativa.</li><li><strong>Messaggi che ci mandi:</strong> il tempo di gestire la richiesta, poi al massimo 12 mesi, salvo obblighi di legge o difesa di un diritto.</li></ul>
+
+<h2>A chi arrivano i dati</h2>
+<p>Non vendiamo dati. Possono trattarli, nei limiti descritti sopra, i fornitori dei servizi:
+GitHub Pages (GitHub, Inc.), Cloudflare, Inc., Microsoft, Google Ireland Ltd. e Google LLC, Amazon EU S.à r.l. (dopo il clic). Possono essere comunicati all'autorità se la legge lo impone.</p>
 
 <h2>Trasferimenti fuori dall'Unione Europea</h2>
-<p>Alcuni di questi fornitori hanno sede o infrastruttura negli Stati Uniti, quindi i
-dati possono essere trasferiti fuori dallo Spazio economico europeo. Il trasferimento
-avviene sulla base del <strong>EU-U.S. Data Privacy Framework</strong>, a cui i fornitori
-aderiscono, e in subordine delle <strong>clausole contrattuali standard</strong> approvate
-dalla Commissione europea (art. 46 GDPR).</p>
+<p>Alcuni fornitori hanno sede o server negli Stati Uniti. Il trasferimento si basa sull'<strong>EU-U.S.
+Data Privacy Framework</strong> per le società che vi aderiscono e, altrimenti, sulle <strong>clausole
+contrattuali standard</strong> della Commissione europea (artt. 45 e 46 GDPR).</p>
+
+<h2>Sei obbligato a dare i dati?</h2>
+<p>I dati tecnici servono per forza a mostrare la pagina. Tutto il resto è facoltativo: se rifiuti il
+consenso leggi il sito senza alcuna limitazione.</p>
 
 <h2>I tuoi diritti</h2>
-<p>Puoi esercitare in qualunque momento i diritti previsti dagli articoli 15-22 del GDPR:
-<strong>accesso</strong> ai tuoi dati, <strong>rettifica</strong>, <strong>cancellazione</strong>,
-<strong>limitazione</strong>, <strong>portabilità</strong> e <strong>opposizione</strong> al
-trattamento, oltre alla <strong>revoca del consenso</strong> dove il trattamento si basa su
-di esso.</p>
-<p>Per farlo scrivi a <a href="mailto:giulianop991@gmail.com">giulianop991@gmail.com</a>. La
-richiesta è gratuita e riceverai risposta entro un mese.</p>
-<p>⚠️ Va detto con onestà: poiché questo sito <strong>non conserva dati che permettano di
-identificarti</strong>, nella maggior parte dei casi non saremo materialmente in grado di
-individuare informazioni riferite a te. Per i dati trattati da Google e Cloudflare puoi
-rivolgerti direttamente a loro, con gli strumenti indicati nelle rispettive informative.</p>
+<p>Hai diritto di <strong>accesso</strong>, <strong>rettifica</strong>, <strong>cancellazione</strong>,
+<strong>limitazione</strong>, <strong>portabilità</strong> e <strong>opposizione</strong> (articoli
+15-22 del GDPR), e di <strong>revocare il consenso</strong>. Scrivi a <a href="mailto:giulianop991@gmail.com">giulianop991@gmail.com</a> o alla PEC: rispondiamo
+entro un mese, senza costi. Di norma non abbiamo dati che permettano di riconoscerti: per quelli
+trattati da Google, Microsoft o Amazon puoi usare anche i loro strumenti.</p>
 
 <h2>Reclamo</h2>
-<p>Se ritieni che il trattamento violi la normativa, hai diritto di proporre reclamo al
-<a href="https://www.garanteprivacy.it/" rel="nofollow noopener">Garante per la protezione
-dei dati personali</a> (Piazza Venezia 11, 00187 Roma) o all'autorità di controllo dello
-Stato in cui risiedi.</p>
+<p>Puoi presentare reclamo al <a href="https://www.garanteprivacy.it/" rel="nofollow noopener">Garante
+per la protezione dei dati personali</a> (Piazza Venezia 11, 00187 Roma) o all'autorità del Paese in
+cui vivi.</p>
 
-<h2>Processi decisionali automatizzati</h2>
-<p>Non viene effettuata alcuna profilazione né alcun processo decisionale automatizzato
-che produca effetti giuridici sulla tua persona.</p>
+<h2>Decisioni automatizzate e profilazione</h2>
+<p>Non prendiamo decisioni automatizzate che producano effetti su di te. L'eventuale profilazione
+pubblicitaria è quella di Google, solo con il tuo consenso.</p>
 
 <h2>Minori</h2>
-<p>Il sito non è rivolto a minori di 14 anni e non raccoglie consapevolmente dati che li
-riguardino.</p>
+<p>Il sito non è rivolto ai minori di 14 anni e non raccoglie consapevolmente dati che li riguardino.</p>
 
 <h2>Modifiche</h2>
-<p>Questa informativa viene rigenerata automaticamente a ogni aggiornamento del sito e
-riporta sempre in cima la data dell'ultima versione. Se cambiano gli strumenti in uso,
-cambia di conseguenza il testo.</p>
+<p>Se cambiano gli strumenti in uso, cambia questo testo: la data in cima dice quando.</p>
 </div>
 </div></main>
 <footer><div class="wrap">
@@ -570,6 +536,7 @@ cambia di conseguenza il testo.</p>
     <a href="/contatti/">Contatti</a>
     <a href="/privacy/">Privacy</a>
     <a href="/cookie/">Cookie</a>
+    <a href="/privacy/#consenso" onclick="return gestisciPrivacy()">Gestisci opzioni privacy</a>
     <a href="/cerca/">Cerca</a>
     <a href="/feed.xml">RSS</a>
   </div>
@@ -581,7 +548,15 @@ cambia di conseguenza il testo.</p>
     Il canale YouTube collegato è <a href="https://www.youtube.com/channel/UCjid0Q5NC0No3HRHIF2_tdg">Soap Opera Italia</a> —
     trovi il nostro canale gemello su <a href="https://serietvfans.com">Serie TV Fans</a>.
   </p>
+  <p class="fdisclaimer">In qualità di Affiliato Amazon riceviamo un guadagno dagli acquisti idonei.</p>
+  <p class="fdisclaimer">Giuliano Puggioni, impresa individuale · Via Genova 10, 07100 Sassari (SS) · P. IVA 02505340907 · REA SS-181151 · PEC <a href="mailto:puggionigiuliano@pec.it">puggionigiuliano@pec.it</a></p>
 </div></footer>
+<script>function gestisciPrivacy(){var n=0,sp="/privacy/#consenso";(function w(){
+if(typeof window.__tcfapi==="function"){var g=window.googlefc=window.googlefc||{};g.callbackQueue=g.callbackQueue||[];
+window.__tcfapi("getTCData",2,function(d,ok){if(ok){g.callbackQueue.push(function(){g.showRevocationMessage()})}else{location.href=sp}});return}
+if(!document.querySelector('script[src*="adsbygoogle"]')){location.href="/?gestisci-privacy=1";return}
+if(++n<20){setTimeout(w,250)}else{location.href=sp}})();return false}
+if(location.search.indexOf("gestisci-privacy=1")>-1)gestisciPrivacy();</script>
 <script>
 document.getElementById('q').addEventListener('keydown', function(ev) {
   if (ev.key !== 'Enter') return;
