@@ -377,8 +377,8 @@ footer .fserie, footer .flegali { display: flex; flex-wrap: wrap; gap: 8px 16px;
 <script>function imgFb(el){var l=[];try{l=JSON.parse(el.dataset.fb||"[]")}catch(e){}
 if(l.length){el.src=l.shift();el.dataset.fb=JSON.stringify(l)}else{el.onerror=null}}</script>
 
+<meta name="google-adsense-account" content="ca-pub-7778653397776213">
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "41c3eca4ff2b438c8cb2f7ccc37d9077"}'></script>
-<script>(function(){var f=0;function segnale(v){window.clarity("consentv2",{ad_Storage:"denied",analytics_Storage:v})}function go(){if(f){window.clarity("start");segnale("granted");return}f=1;(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","y3rrqcrvqb");segnale("granted")}function stop(){if(!f)return;segnale("denied");window.clarity("stop")}var n=0;(function w(){if(typeof window.__tcfapi=="function"){window.__tcfapi("addEventListener",2,function(d,ok){if(!ok||!d)return;if(d.gdprApplies===false){go();return}if(d.eventStatus=="tcloaded"||d.eventStatus=="useractioncomplete"){var c=(d.purpose&&d.purpose.consents)||{};if(c[1]&&c[8])go();else stop()}});return}if(++n<60)setTimeout(w,500)})()})();</script>
 </head>
 <body>
 <div class="topbar"><div class="wrap">
@@ -401,14 +401,16 @@ if(l.length){el.src=l.shift();el.dataset.fb=JSON.stringify(l)}else{el.onerror=nu
 delle informazioni è nella <a href="/privacy/">privacy policy</a>.</p>
 
 <h2>Senza consenso: solo tecnica e conteggi anonimi</h2>
-<ul><li><strong>Consegna delle pagine</strong> (GitHub Pages (GitHub, Inc.)): registro tecnico del server, nessun cookie nostro.</li><li><strong>Memoria della tua scelta sul consenso</strong> (Google): cookie tecnico <em>FCCDCF</em> ed eventuali voci nella memoria del browser.</li><li><strong>Cloudflare Web Analytics:</strong> conta le visite in forma aggregata, <strong>senza cookie</strong> e senza scrivere nulla sul dispositivo.</li></ul>
+<ul><li><strong>Consegna delle pagine</strong> (GitHub Pages (GitHub, Inc.)): registro tecnico del server, nessun cookie nostro.</li><li><strong>Memoria della tua scelta sul consenso</strong> (Google, solo negli articoli): cookie tecnico <em>FCCDCF</em> ed eventuali voci nella memoria del browser.</li><li><strong>Cloudflare Web Analytics:</strong> conta le visite in forma aggregata, <strong>senza cookie</strong> e senza scrivere nulla sul dispositivo.</li></ul>
 
 <h2>Solo con il tuo consenso</h2>
-<ul><li><strong>Microsoft Clarity</strong> (mappe di clic e di scorrimento, riproduzione della visita): salva <em>_clck</em> (circa 1 anno) e <em>_clsk</em> (1 giorno). Lo strumento non viene caricato senza il tuo sì.</li><li><strong>Google AdSense e partner</strong> (annunci, misurazione, profilazione pubblicitaria): i cookie e le durate sono elencati nel messaggio di consenso e nella <a href="https://policies.google.com/technologies/cookies?hl=it" rel="nofollow noopener">pagina sui cookie di Google</a>.</li></ul>
+<ul><li><strong>Microsoft Clarity</strong> (mappe di clic e di scorrimento, riproduzione della visita, solo negli articoli): salva <em>_clck</em> (circa 1 anno) e <em>_clsk</em> (1 giorno). Lo strumento non viene caricato senza il tuo sì.</li><li><strong>Google AdSense e partner</strong> (solo negli articoli: annunci, misurazione, profilazione pubblicitaria): i cookie e le durate sono elencati nel messaggio di consenso e nella <a href="https://policies.google.com/technologies/cookies?hl=it" rel="nofollow noopener">pagina sui cookie di Google</a>.</li></ul>
 <h2>Come dare, rifiutare o ritirare il consenso</h2>
-<p>La scelta si fa nel messaggio di Google. Puoi riaprirlo quando vuoi: <a href="/privacy/#consenso" onclick="return gestisciPrivacy()">Gestisci opzioni privacy</a>. Rifiutare
-non limita la lettura del sito. Se il messaggio non compare, non hai dato alcun consenso e le mappe di
-clic restano spente. Per gli annunci puoi usare anche
+<p>La scelta si fa nel messaggio di Google, che sta <strong>solo negli articoli</strong>. Puoi
+riaprirlo quando vuoi da un articolo, con il link «Gestisci opzioni privacy» in fondo alla pagina;
+oppure cancella cookie e dati del sito dal browser e la scelta viene dimenticata. Rifiutare non limita
+la lettura del sito. Se il messaggio non compare, non hai dato alcun consenso e le mappe di clic
+restano spente. Le pagine che non sono articoli non caricano né AdSense né Clarity. Per gli annunci puoi usare anche
 <a href="https://myadcenter.google.com/" rel="nofollow noopener">le impostazioni del tuo account Google</a>.</p>
 
 <h2>YouTube: il lettore parte solo se premi play</h2>
@@ -434,6 +436,7 @@ cookie di Amazon che riconoscono la provenienza della visita.</p>
   <div class="flegali">
     <a href="/archivio/">Archivio completo</a>
     <a href="/chi-siamo/">Chi siamo</a>
+    <a href="/metodo/">Come lavoriamo</a>
     <a href="/contatti/">Contatti</a>
     <a href="/privacy/">Privacy</a>
     <a href="/cookie/">Cookie</a>
@@ -455,7 +458,7 @@ cookie di Amazon che riconoscono la provenienza della visita.</p>
 <script>function gestisciPrivacy(){var n=0,sp="/privacy/#consenso";(function w(){
 if(typeof window.__tcfapi==="function"){var g=window.googlefc=window.googlefc||{};g.callbackQueue=g.callbackQueue||[];
 window.__tcfapi("getTCData",2,function(d,ok){if(ok){g.callbackQueue.push(function(){g.showRevocationMessage()})}else{location.href=sp}});return}
-if(!document.querySelector('script[src*="adsbygoogle"]')){location.href="/?gestisci-privacy=1";return}
+if(!document.querySelector('script[src*="adsbygoogle"]')){location.href=sp;return}
 if(++n<20){setTimeout(w,250)}else{location.href=sp}})();return false}
 if(location.search.indexOf("gestisci-privacy=1")>-1)gestisciPrivacy();</script>
 <script>

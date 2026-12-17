@@ -377,9 +377,8 @@ footer .fserie, footer .flegali { display: flex; flex-wrap: wrap; gap: 8px 16px;
 <script>function imgFb(el){var l=[];try{l=JSON.parse(el.dataset.fb||"[]")}catch(e){}
 if(l.length){el.src=l.shift();el.dataset.fb=JSON.stringify(l)}else{el.onerror=null}}</script>
 
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7778653397776213" crossorigin="anonymous"></script>
+<meta name="google-adsense-account" content="ca-pub-7778653397776213">
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "41c3eca4ff2b438c8cb2f7ccc37d9077"}'></script>
-<script>(function(){var f=0;function segnale(v){window.clarity("consentv2",{ad_Storage:"denied",analytics_Storage:v})}function go(){if(f){window.clarity("start");segnale("granted");return}f=1;(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","y3rrqcrvqb");segnale("granted")}function stop(){if(!f)return;segnale("denied");window.clarity("stop")}var n=0;(function w(){if(typeof window.__tcfapi=="function"){window.__tcfapi("addEventListener",2,function(d,ok){if(!ok||!d)return;if(d.gdprApplies===false){go();return}if(d.eventStatus=="tcloaded"||d.eventStatus=="useractioncomplete"){var c=(d.purpose&&d.purpose.consents)||{};if(c[1]&&c[8])go();else stop()}});return}if(++n<60)setTimeout(w,500)})()})();</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://soapoperaitalia.com/"}, {"@type": "ListItem", "position": 2, "name": "La Promessa"}]}</script>
 </head>
 <body>
@@ -495,6 +494,7 @@ if(l.length){el.src=l.shift();el.dataset.fb=JSON.stringify(l)}else{el.onerror=nu
   <div class="flegali">
     <a href="/archivio/">Archivio completo</a>
     <a href="/chi-siamo/">Chi siamo</a>
+    <a href="/metodo/">Come lavoriamo</a>
     <a href="/contatti/">Contatti</a>
     <a href="/privacy/">Privacy</a>
     <a href="/cookie/">Cookie</a>
@@ -516,7 +516,7 @@ if(l.length){el.src=l.shift();el.dataset.fb=JSON.stringify(l)}else{el.onerror=nu
 <script>function gestisciPrivacy(){var n=0,sp="/privacy/#consenso";(function w(){
 if(typeof window.__tcfapi==="function"){var g=window.googlefc=window.googlefc||{};g.callbackQueue=g.callbackQueue||[];
 window.__tcfapi("getTCData",2,function(d,ok){if(ok){g.callbackQueue.push(function(){g.showRevocationMessage()})}else{location.href=sp}});return}
-if(!document.querySelector('script[src*="adsbygoogle"]')){location.href="/?gestisci-privacy=1";return}
+if(!document.querySelector('script[src*="adsbygoogle"]')){location.href=sp;return}
 if(++n<20){setTimeout(w,250)}else{location.href=sp}})();return false}
 if(location.search.indexOf("gestisci-privacy=1")>-1)gestisciPrivacy();</script>
 <script>

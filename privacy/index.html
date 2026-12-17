@@ -377,8 +377,8 @@ footer .fserie, footer .flegali { display: flex; flex-wrap: wrap; gap: 8px 16px;
 <script>function imgFb(el){var l=[];try{l=JSON.parse(el.dataset.fb||"[]")}catch(e){}
 if(l.length){el.src=l.shift();el.dataset.fb=JSON.stringify(l)}else{el.onerror=null}}</script>
 
+<meta name="google-adsense-account" content="ca-pub-7778653397776213">
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "41c3eca4ff2b438c8cb2f7ccc37d9077"}'></script>
-<script>(function(){var f=0;function segnale(v){window.clarity("consentv2",{ad_Storage:"denied",analytics_Storage:v})}function go(){if(f){window.clarity("start");segnale("granted");return}f=1;(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","y3rrqcrvqb");segnale("granted")}function stop(){if(!f)return;segnale("denied");window.clarity("stop")}var n=0;(function w(){if(typeof window.__tcfapi=="function"){window.__tcfapi("addEventListener",2,function(d,ok){if(!ok||!d)return;if(d.gdprApplies===false){go();return}if(d.eventStatus=="tcloaded"||d.eventStatus=="useractioncomplete"){var c=(d.purpose&&d.purpose.consents)||{};if(c[1]&&c[8])go();else stop()}});return}if(++n<60)setTimeout(w,500)})()})();</script>
 </head>
 <body>
 <div class="topbar"><div class="wrap">
@@ -434,9 +434,10 @@ in forma aggregata.</li>
 <p>Usiamo <strong>Microsoft Clarity</strong> per vedere come vengono letti gli articoli. Registra
 clic e tocchi, movimenti del puntatore, scorrimento, dimensione dello schermo, tipo di dispositivo,
 pagine viste nella visita, e permette di rivedere la visita in forma di riproduzione.</p>
-<p><strong>Parte solo se dai il consenso</strong> nel messaggio di Google (archiviare informazioni
-sul dispositivo e misurare i contenuti). Se rifiuti, o se il messaggio non compare, lo strumento non
-viene caricato. Se il tuo Paese è fuori dall'area a cui si applicano queste norme europee (Spazio
+<p>Funziona <strong>solo negli articoli</strong> e <strong>parte solo se dai il consenso</strong>
+nel messaggio di Google (archiviare informazioni sul dispositivo e misurare i contenuti). Se rifiuti,
+o se il messaggio non compare, lo strumento non viene caricato; nelle altre pagine del sito non c'è
+nemmeno il codice. Se il tuo Paese è fuori dall'area a cui si applicano queste norme europee (Spazio
 economico europeo, Regno Unito, Svizzera), parte senza la richiesta.</p>
 <ul>
 <li><strong>Base giuridica:</strong> il tuo <strong>consenso</strong> (art. 6.1.a GDPR e art. 122 del
@@ -444,10 +445,13 @@ Codice privacy), che puoi revocare quando vuoi.</li>
 <li><a href="https://privacy.microsoft.com/it-it/privacystatement" rel="nofollow noopener">Informativa di Microsoft</a></li>
 </ul><h3>4. Pubblicità e messaggio di consenso</h3>
 
-<p>Le pagine contengono il codice di <strong>Google AdSense</strong>. Quando le apri, il tuo browser
-contatta i server di Google, che ricevono il tuo indirizzo IP e l'indirizzo della pagina. Lo stesso
-codice mostra, dove previsto, il messaggio di consenso di Google (standard IAB TCF) e salva la tua
-scelta in un cookie tecnico (<em>FCCDCF</em>) o nella memoria del browser.</p>
+<p>Il codice di <strong>Google AdSense</strong> è presente <strong>solo negli articoli</strong>.
+Home, elenchi delle serie, archivio, ricerca, «Chi siamo», «Come lavoriamo», contatti, privacy e
+cookie <strong>non lo caricano</strong>: su quelle pagine il tuo browser non contatta Google per la
+pubblicità. Quando apri un articolo, il tuo browser contatta i server di Google, che ricevono il tuo
+indirizzo IP e l'indirizzo della pagina. Lo stesso codice mostra, dove previsto, il messaggio di
+consenso di Google (standard IAB TCF) e salva la tua scelta in un cookie tecnico (<em>FCCDCF</em>) o
+nella memoria del browser.</p>
 <p>Se acconsenti, Google e i suoi partner possono usare cookie e identificatori per scegliere gli
 annunci, misurarli e limitarne la ripetizione. L'elenco dei partner è dentro il messaggio di
 consenso, alla voce «Gestisci opzioni». Google tratta questi dati come titolare autonomo.</p>
@@ -484,12 +488,17 @@ informativa</a>.</li>
 </ul>
 
 <h2 id="consenso">Consenso: come cambiarlo o ritirarlo</h2>
-<p><a href="/privacy/#consenso" onclick="return gestisciPrivacy()">Gestisci opzioni privacy</a> riapre il messaggio di Google. La revoca vale da quel momento e non tocca quello
-che è stato fatto prima. Se il messaggio non si apre, non ti è stato chiesto alcun consenso e le mappe
-di clic sono spente; puoi comunque cancellare cookie e dati del sito dal browser.</p>
+<p>Il messaggio di consenso di Google e le mappe di clic stanno <strong>solo negli articoli</strong>,
+quindi la scelta si cambia da lì: apri un articolo qualsiasi e usa il link «Gestisci opzioni privacy»
+in fondo alla pagina, che riapre il messaggio. In alternativa <strong>cancella cookie e dati del sito
+dal browser</strong>: la tua scelta viene dimenticata e alla prossima visita di un articolo il messaggio
+ricompare. La revoca vale da quel momento e non tocca quello che è stato fatto prima.</p>
+<p>Su questa e sulle altre pagine senza pubblicità non c'è nessun messaggio da riaprire: non ti è stato
+chiesto alcun consenso e le mappe di clic sono spente. Se in un articolo il messaggio non compare,
+non hai dato alcun consenso.</p>
 
 <h2>Per quanto tempo</h2>
-<ul><li><strong>Dati tecnici del server</strong> (GitHub): per il tempo necessario alla sicurezza del servizio, secondo le regole di GitHub; noi non li scarichiamo.</li><li><strong>Cloudflare Web Analytics:</strong> conserviamo solo numeri complessivi, senza dati che identifichino una persona.</li><li><strong>Microsoft Clarity:</strong> le riproduzioni delle visite 30 giorni, le mappe di clic e di scorrimento 9 mesi.</li><li><strong>Pubblicità e scelta sul consenso:</strong> per le durate indicate da Google nel messaggio di consenso e nella sua informativa.</li><li><strong>Messaggi che ci mandi:</strong> il tempo di gestire la richiesta, poi al massimo 12 mesi, salvo obblighi di legge o difesa di un diritto.</li></ul>
+<ul><li><strong>Dati tecnici del server</strong> (GitHub): per il tempo necessario alla sicurezza del servizio, secondo le regole di GitHub; noi non li scarichiamo.</li><li><strong>Cloudflare Web Analytics:</strong> conserviamo solo numeri complessivi, senza dati che identifichino una persona.</li><li><strong>Microsoft Clarity:</strong> le riproduzioni delle visite 30 giorni, le mappe di clic e di scorrimento 9 mesi.</li><li><strong>Pubblicità e scelta sul consenso (solo negli articoli):</strong> per le durate indicate da Google nel messaggio di consenso e nella sua informativa.</li><li><strong>Messaggi che ci mandi:</strong> il tempo di gestire la richiesta, poi al massimo 12 mesi, salvo obblighi di legge o difesa di un diritto.</li></ul>
 
 <h2>A chi arrivano i dati</h2>
 <p>Non vendiamo dati. Possono trattarli, nei limiti descritti sopra, i fornitori dei servizi:
@@ -533,6 +542,7 @@ pubblicitaria è quella di Google, solo con il tuo consenso.</p>
   <div class="flegali">
     <a href="/archivio/">Archivio completo</a>
     <a href="/chi-siamo/">Chi siamo</a>
+    <a href="/metodo/">Come lavoriamo</a>
     <a href="/contatti/">Contatti</a>
     <a href="/privacy/">Privacy</a>
     <a href="/cookie/">Cookie</a>
@@ -554,7 +564,7 @@ pubblicitaria è quella di Google, solo con il tuo consenso.</p>
 <script>function gestisciPrivacy(){var n=0,sp="/privacy/#consenso";(function w(){
 if(typeof window.__tcfapi==="function"){var g=window.googlefc=window.googlefc||{};g.callbackQueue=g.callbackQueue||[];
 window.__tcfapi("getTCData",2,function(d,ok){if(ok){g.callbackQueue.push(function(){g.showRevocationMessage()})}else{location.href=sp}});return}
-if(!document.querySelector('script[src*="adsbygoogle"]')){location.href="/?gestisci-privacy=1";return}
+if(!document.querySelector('script[src*="adsbygoogle"]')){location.href=sp;return}
 if(++n<20){setTimeout(w,250)}else{location.href=sp}})();return false}
 if(location.search.indexOf("gestisci-privacy=1")>-1)gestisciPrivacy();</script>
 <script>
